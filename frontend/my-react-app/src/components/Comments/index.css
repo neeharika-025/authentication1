@@ -1,0 +1,19 @@
+.forms {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.title{
+    margin:5px;
+}
+.description{
+    margin:5px;
+}
+.beforeLikeImage{
+    height:50px;
+    width: 50px;
+}
+.afterLikeImage{
+    height:50px;
+    width: 50px;
+}
